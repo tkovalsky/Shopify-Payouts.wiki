@@ -9,12 +9,13 @@ After installing the app, you will need to configure it one-time.
 1) Log into your Quickbooks Online account so that we link the Qwibo app to your Shopify store
 
 2) Configure some basic settings so that we know how to process transactions 
-* Process Expenses as:
-** Expense: Expenses are itemized in Quickbooks. You will need to process the difference when reconciling Quickbooks. You may also need to process a Journal Entry.
 
-** Journal Entry: Expenses are processed as Journal Entries. You will still need to process the difference when reconciling the transaction in Quickbooks. You may also need to process a Journal Entry.
+Process Expenses as:
+* Expense: Expenses are itemized in Quickbooks. You will need to process the difference when reconciling Quickbooks. You may also need to process a Journal Entry.
 
-** None: This is the suggested setting, you will process the net difference when reconciling the payout in Quickbooks)
+* Journal Entry: Expenses are processed as Journal Entries. You will still need to process the difference when reconciling the transaction in Quickbooks. You may also need to process a Journal Entry.
+
+* None: This is the suggested setting, you will process the net difference when reconciling the payout in Quickbooks)
 
 * Payment Method: This is a list from your Quickbooks Online records. Recommended to select "Cash" or similar.
 
