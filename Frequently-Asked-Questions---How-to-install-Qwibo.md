@@ -3,11 +3,6 @@ Thank you for download Qwibo so that you can synchronize your Shopify Orders wit
 🚀
 After installing the app, you will need to configure it one-time.
 
-![Image of Qwibo app configuration](https://drive.google.com/file/d/1nxF1Dz3QXsiSpGzYJz7BioBZGW1ZGpFr/)
-
-![](https://drive.google.com/file/d/1nxF1Dz3QXsiSpGzYJz7BioBZGW1ZGpFr/view?usp=sharing)
-![](https://drive.google.com/file/d/157W6IlSorN_s6YTY7Q6dtwEKxqQSdw_9/view?usp=sharing)
-
 1) Log into your Quickbooks Online account so that we link the Qwibo app to your Shopify store
 
 2) Configure some basic settings so that we know how to process transactions 
