@@ -3,7 +3,7 @@ Thank you for download Qwibo so that you can synchronize your Shopify Orders wit
 🚀
 After installing the app, you will need to configure it one-time.
 
-![Image of Qwibo app configuration](https://drive.google.com/file/d/1nxF1Dz3QXsiSpGzYJz7BioBZGW1ZGpFr/view?usp=sharing)
+![Image of Qwibo app configuration](https://drive.google.com/file/d/1nxF1Dz3QXsiSpGzYJz7BioBZGW1ZGpFr/)
 
 ![](https://drive.google.com/file/d/1nxF1Dz3QXsiSpGzYJz7BioBZGW1ZGpFr/view?usp=sharing)
 ![](https://drive.google.com/file/d/157W6IlSorN_s6YTY7Q6dtwEKxqQSdw_9/view?usp=sharing)
